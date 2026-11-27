@@ -1,0 +1,18 @@
+From: Dana Ruiz <dana@example.com>
+Subject: RFQ - mounting bracket BRK-114, qty 50
+
+Hi,
+
+Please quote 50 pcs of the mounting bracket on the attached drawing BRK-114 rev B.
+
+- Material: 6061-T6 aluminum, 0.25" plate
+- Size: 4.00" x 3.00"
+- Four 0.257" thru holes, two slots per the drawing
+- Break all edges, clear anodize (Type II)
+- Need them delivered in 3 weeks to our Dock 2
+
+We have a resale certificate on file, so no sales tax. Net 30 is our standard.
+
+Thanks,
+Dana Ruiz
+Purchasing, Example Pump Co.
