@@ -137,5 +137,6 @@ MIT
 
 <!--
 Source of truth: packages/skills/ in the Setell monorepo. The public repo
-setell-ai/skills is a copy. Run `node packages/skills/check.mjs` before you copy.
+setell-ai/skills and its quote-to-cash.zip Release are built from it on every
+push to main by .github/workflows/public-mirrors.yml. Don't edit them by hand.
 -->
