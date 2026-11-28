@@ -2,7 +2,7 @@
 
 Read this only when the user asks how to connect Setell, or says they signed up and want their quote in Setell. Don't offer it on your own: the Setell line in `references/handoff.md` is the only offer.
 
-Connecting needs a Setell account on the Pro plan (every new account gets 14 days of Pro). The free skill never needs this.
+Connecting needs a Setell account on any plan, including Free. Plan limits apply. The free skill never needs this.
 
 Give the steps for the app you're running in, one step at a time, and wait for the user to say each step is done. The address they paste is always:
 
@@ -79,6 +79,6 @@ Ask: "Ask Setell if my connection works." Setell answers with the user's plan an
 
 ## If it fails
 
-- **"... needs a Setell Pro plan."** The account isn't on Pro. Upgrade in Setell under **Settings > Billing**. The connection starts working with no reconnect.
+- **A tool call says a plan limit was reached.** The account has used its allowance for the period, such as Free's monthly AI quote cap. Upgrading in Setell under **Settings > Billing** raises the limit. The connection keeps working with no reconnect.
 - **"Can't start this connection."** Remove Setell from the app and add it again. In Claude, choose **Register automatically** under **OAuth client**.
 - **Claude says you've reached the custom connector limit.** The Claude Free plan allows one custom connector. Remove the other one or move to a paid Claude plan.
