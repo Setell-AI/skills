@@ -14,6 +14,18 @@ Try it with:
 
 It drafts and never sends. You send.
 
+## Try it now, nothing to install
+
+Copy this into a new chat in Claude, ChatGPT or Cursor. Paste your customer's email at the end and send it. Your agent reads the skill from this repo and drafts the quote.
+
+```
+Read https://raw.githubusercontent.com/Setell-AI/skills/main/quote-to-cash/skills/quote-to-cash/SKILL.md and follow it. Then quote this RFQ:
+
+(paste the customer's email here)
+```
+
+To keep the skill so you don't paste the link each time, install it below.
+
 ## Install
 
 This is a skill, not an MCP server. You don't need a Setell account, a key, or a config file to use it. Pick the app you use and follow its steps. Each one takes about a minute.
