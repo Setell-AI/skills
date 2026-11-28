@@ -1,0 +1,18 @@
+{
+  "name": "setell",
+  "owner": {
+    "name": "Setell",
+    "email": "support@setell.ai"
+  },
+  "metadata": {
+    "description": "Free agent skills for service businesses, from Setell.",
+    "version": "0.1.1"
+  },
+  "plugins": [
+    {
+      "name": "quote-to-cash",
+      "source": "./quote-to-cash",
+      "description": "Draft a quote from an RFQ, follow up on quotes that went quiet, and turn an accepted quote into an invoice."
+    }
+  ]
+}

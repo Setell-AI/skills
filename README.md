@@ -80,6 +80,14 @@ Both apps load skills from the same folder, so one command sets up both.
 
 3. Restart Cursor or Codex.
 
+### Any agent, with one command
+
+If you have Node.js, this installs the skill for the agents on your computer (Claude Code, Codex, Cursor and many more). It asks which ones.
+
+```
+npx skills add setell-ai/skills
+```
+
 ### Other agents that read `SKILL.md`
 
 Copy the folder `quote-to-cash/skills/quote-to-cash/` into the folder your agent loads skills from.

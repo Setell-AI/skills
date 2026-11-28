@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "setell": {
+      "url": "https://go.setell.ai/api/mcp"
+    }
+  }
+}
