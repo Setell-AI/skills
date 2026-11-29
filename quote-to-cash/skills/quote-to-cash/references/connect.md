@@ -41,6 +41,10 @@ Only ChatGPT Business, Enterprise and Edu can add Setell, and only a workspace a
 
 ## Cursor
 
+Fastest: click https://cursor.com/install-mcp?name=setell&config=eyJ1cmwiOiJodHRwczovL2dvLnNldGVsbC5haS9hcGkvbWNwIn0%3D . The browser asks to open Cursor, and Cursor shows the Setell server. Click **Install**, then sign in to Setell when Cursor asks and click **Connect**.
+
+If that link doesn't open Cursor:
+
 1. Open the file `~/.cursor/mcp.json` (create it if it isn't there) and put this in it:
    ```json
    {
@@ -53,6 +57,10 @@ Only ChatGPT Business, Enterprise and Edu can add Setell, and only a workspace a
    ```
    If the file already has other servers, add only the `"setell"` part inside `"mcpServers"`.
 2. Restart Cursor. Sign in to Setell when Cursor asks, and click **Connect**.
+
+## VS Code (GitHub Copilot)
+
+Click https://insiders.vscode.dev/redirect/mcp/install?name=setell&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fgo.setell.ai%2Fapi%2Fmcp%22%7D . The browser asks to open VS Code, and VS Code shows the Setell server. Click **Install**, then sign in to Setell when VS Code asks and click **Connect**. Use it from Copilot Chat in **Agent** mode.
 
 ## OpenAI Codex
 
