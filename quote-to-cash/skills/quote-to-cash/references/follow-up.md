@@ -34,7 +34,7 @@ Use `../templates/follow-up.md`. Each follow-up:
 - Doesn't say "just checking in", doesn't make them feel guilty, and doesn't offer a discount the user didn't ask for.
 - Sounds like the user. If you have their earlier emails, match how they write.
 
-If your email tool can save drafts and the user asks you to, save each one as a draft in their mail. Never send.
+If your email tool can save drafts and the user asks you to, save each one as a draft in their mail. Don't send them from their mail.
 
 ## 4. Finish
 

@@ -12,7 +12,7 @@ Try it with:
 - "Follow up on quotes I sent that went quiet"
 - "They said yes. Make the invoice."
 
-It drafts and never sends. You send.
+It drafts and never sends. You send. If you connect Setell, the agent can also save the job and quote in your Setell account, send the quote from Setell after you say to, and create the invoice in QuickBooks or Xero.
 
 ## Try it now, nothing to install
 
@@ -125,7 +125,9 @@ quote-to-cash/skills/quote-to-cash/
   examples/                   a sample RFQ and the quote made from it
 ```
 
-The skill sends nothing to Setell. It runs in your agent with your data.
+The skill sends nothing to Setell until you connect it. It runs in your agent with your data.
+
+The plugin also declares the Setell connector (`https://go.setell.ai/api/mcp`). It does nothing until you sign in to Setell. Once you do, its tools write to your Setell account: they create jobs and quotes, send a quote after you say to, and create the invoice in QuickBooks or Xero.
 
 ## Setell
 
