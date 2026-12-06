@@ -1,7 +1,7 @@
 {
   "name": "quote-to-cash",
   "displayName": "Quote-to-cash",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Draft a line-item quote from a customer's request, follow up on quotes that went quiet, and turn an accepted quote into an invoice. For contractors, machine shops and service businesses.",
   "author": {
     "name": "Setell",
