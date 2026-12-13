@@ -6,7 +6,7 @@ The user answered the numbers question with: labor $95/hour, 25% markup on mater
 
 # Quote Q-20261127-01
 
-**For:** Dana Ruiz, Example Pump Co., dana@example.com
+**For:** Dana Ruiz, Purchasing, Example Pump Co.
 **Job:** Mounting bracket BRK-114 rev B, qty 50
 **Ship to:** Example Pump Co., Dock 2
 **Date:** 2026-11-27 · **Valid until:** 2026-12-27

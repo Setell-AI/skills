@@ -1,12 +1,18 @@
 {
   "name": "quote-to-cash",
   "displayName": "Quote-to-cash",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "description": "Draft a line-item quote from a customer's request, follow up on quotes that went quiet, and turn an accepted quote into an invoice. For contractors, machine shops and service businesses.",
-  "author": { "name": "Setell", "email": "support@setell.ai" },
-  "homepage": "https://setell.ai/skills/quote-to-cash",
-  "repository": "https://github.com/setell-ai/skills",
+  "author": { "name": "Setell" },
   "license": "MIT",
-  "keywords": ["quote", "estimate", "rfq", "invoice", "follow-up", "contractor", "machine-shop", "small-business"],
-  "logo": "https://setell.ai/skills/quote-to-cash-icon.png"
+  "keywords": [
+    "quote",
+    "estimate",
+    "rfq",
+    "invoice",
+    "follow-up",
+    "contractor",
+    "machine-shop",
+    "small-business"
+  ]
 }

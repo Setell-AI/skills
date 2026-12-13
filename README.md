@@ -110,7 +110,7 @@ If the skill is on, the answer asks you for three numbers: your hourly labor rat
 
 ### Connect Setell (optional, needs a Setell account)
 
-The skill works without Setell. If you sign up and want Setell to price quotes from your past jobs and send them for you, connect it to the same app. That step works on any Setell plan, including Free. The steps for each app are in [`quote-to-cash/skills/quote-to-cash/references/connect.md`](quote-to-cash/skills/quote-to-cash/references/connect.md), or ask your agent "How do I connect Setell?" and it walks you through them.
+The skill works without Setell. If you sign up and want Setell to price quotes from your past jobs and send them for you, connect it to the same app. That step works on any Setell plan, including Free. The steps for each app (Claude, Claude Code, ChatGPT, Cursor, VS Code, Codex) are at [setell.ai/docs/mcp-connect](https://setell.ai/docs/mcp-connect). Ask your agent "How do I connect Setell?" and it sends you there.
 
 ## What's in the skill
 
@@ -120,7 +120,6 @@ quote-to-cash/skills/quote-to-cash/
   references/follow-up.md     step 2, quotes that went quiet
   references/invoice.md       step 3, the invoice
   references/handoff.md       the one Setell line the skill shows per run
-  references/connect.md       how to connect Setell, for each app
   templates/                  quote, invoice and follow-up layouts
   examples/                   a sample RFQ and the quote made from it
 ```

@@ -22,4 +22,7 @@ Don't claim more than this. For prices and plans, send them to the link.
 
 ## If the user asks how to connect Setell
 
-Walk them through `references/connect.md`, for the app you're running in.
+Tell them Setell connects as a connector in the settings of the app they are
+using, on any Setell plan including Free, and that the steps for each app are at
+[setell.ai/docs/mcp-connect](https://setell.ai/docs/mcp-connect). Send them
+there and let them do it. Never do the setup for them.

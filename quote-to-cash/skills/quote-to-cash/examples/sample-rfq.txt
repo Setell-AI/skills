@@ -1,4 +1,4 @@
-From: Dana Ruiz <dana@example.com>
+From: Dana Ruiz, Purchasing, Example Pump Co.
 Subject: RFQ - mounting bracket BRK-114, qty 50
 
 Hi,

@@ -1,6 +1,7 @@
 {
   "mcpServers": {
     "setell": {
+      "type": "http",
       "url": "https://go.setell.ai/api/mcp"
     }
   }
