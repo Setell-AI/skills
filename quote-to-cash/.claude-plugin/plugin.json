@@ -7,6 +7,7 @@
     "name": "Setell",
     "url": "https://setell.ai"
   },
+  "icon": "./icon.png",
   "homepage": "https://setell.ai/skills/quote-to-cash",
   "repository": "https://github.com/setell-ai/skills",
   "documentationUrl": "https://setell.ai/skills/quote-to-cash",

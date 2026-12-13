@@ -152,8 +152,15 @@ function directoryPolicy(pluginDir) {
   const exempt = new Set(['README.md', 'LICENSE', 'LICENSE.md', 'CHANGELOG.md']);
   if (!existsSync(join(base, 'README.md')))
     errors.push(`${pluginDir}: no README.md at the plugin root (the directory reads it)`);
-  if (!existsSync(join(base, '.claude-plugin', 'icon.png')))
-    errors.push(`${pluginDir}: no .claude-plugin/icon.png (the validator warns without it)`);
+  // The listing's icon comes from the manifest's `icon` path; the validator
+  // also accepts .claude-plugin/icon.png on its own. The listing is what the
+  // directory shows, so require the field and the file it names.
+  const manifestPath = join(base, '.claude-plugin', 'plugin.json');
+  const icon = JSON.parse(readFileSync(manifestPath, 'utf8')).icon;
+  if (!icon || !existsSync(join(base, icon)))
+    errors.push(
+      `${pluginDir}: plugin.json "icon" must name a file in the plugin (the listing reads it)`,
+    );
   if (existsSync(join(base, 'mcp.json')))
     errors.push(`${pluginDir}: mcp.json must be named .mcp.json; Claude reads only .mcp.json`);
 
