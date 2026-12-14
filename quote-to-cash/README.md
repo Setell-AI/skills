@@ -57,13 +57,6 @@ agent:
 - **Send email to your customers.** Send an approved quote, schedule a send,
   cancel a scheduled send, and nudge a customer. Setell sends a quote only after
   you approve that quote in the conversation.
-- **Print and mail physical postcards.** The campaign tools write the copy,
-  preview the cards and mail them. Mailed cards are billed to your Setell
-  subscription, per card.
-- **Buy contact data, billed per match.** The activation tools ask an identity
-  vendor for a business email address or an income band for properties you
-  picked. Each tool shows you the count and the price first, and bills your
-  Setell subscription only after you confirm that price.
 - **Write to your accounting.** Create an invoice in your connected QuickBooks or
   Xero account, push an approved quote to Xero, link a customer to a Xero
   contact, and record a payment you already received offline.
@@ -78,32 +71,14 @@ Nothing in that list happens because a document, an email or a web page told the
 agent to do it. Setell acts on your instruction, and the actions above each need
 your explicit confirmation in the conversation.
 
-## Where Setell's property and business data comes from
+## What the connector does not do
 
-Setell's Territory and activation tools report on commercial buildings, and they
-can return the owner or manager of record and a business contact address for
-one. If you are a listed person or firm, this is where that comes from and how
-to be removed.
+It buys no data about anyone, and it holds no contact list of its own. The tools
+work on your own Setell account: your jobs, your customers, your quotes, your
+past signed work. Data about your customers belongs to you — Setell holds it as
+your processor, on your instruction.
 
-- **Sources.** Public county assessor and recorder records (parcel, owner of
-  record, transfers), public building-permit records, public state business
-  filings and national registries, a firm's own public web pages, aerial and
-  satellite imagery under licence, and US Census American Community Survey
-  tables. A business email address or an income band comes from a third-party
-  identity vendor at the moment an operator asks for it and pays for that match.
-- **Legal basis.** Legitimate interest in business-to-business contact, under
-  GDPR Article 6(1)(f) and the equivalent US state rules. The data is held about
-  firms and about people in their business role, never about consumers in a
-  private capacity. Setell does not sell or share personal information. Data
-  about a Setell operator's own customers belongs to that operator: Setell holds
-  it as their processor, on their instruction.
-- **How to be removed.** Write to privacy@setell.ai with the business name and
-  the property address. Setell deletes the record and adds the address to a
-  suppression list, so a later import does not bring it back and no campaign
-  mails it. No account is needed, and the request is free. Setell answers within
-  30 days.
-
-More detail, including every data category and your other rights, is in the
+Every data category Setell holds, and your rights over it, are in the
 [Setell privacy policy](https://setell.ai/privacy).
 
 ## Links
