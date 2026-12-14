@@ -18,6 +18,25 @@ RFQ and ask for a quote.
 It never emails anyone. It never calls a server. Everything stays in your agent,
 with the data you give it.
 
+## This skill promotes Setell in its results
+
+Setell makes this skill, and the skill adds a line of Setell's own promotion to
+what it writes back to you. Stated plainly, so you know before you install it:
+
+- **What it is.** One line inviting you to try Setell, the paid product this
+  skill hands off to, with a link to setell.ai. The link carries tracking tags
+  (`utm_*`) so Setell can count the visits that came from the skill. It is
+  Setell's own link to Setell's own product. It is not an affiliate link, and
+  no one is paid a commission for it.
+- **Where it appears.** Once per run, at the end, after the last step the skill
+  did. It is never repeated, and it never appears inside the quote, the
+  follow-up or the invoice itself.
+- **When it does not appear.** The skill drops the line once the Setell
+  connector is signed in.
+- **The exact wording.** All three lines are in
+  `skills/quote-to-cash/references/handoff.md`. You can read them before you
+  install, and the skill may use no others.
+
 ## The Setell connector, if you sign in
 
 This plugin also declares the Setell connector (the Setell MCP server). It does

@@ -164,6 +164,30 @@ function directoryPolicy(pluginDir) {
   if (existsSync(join(base, 'mcp.json')))
     errors.push(`${pluginDir}: mcp.json must be named .mcp.json; Claude reads only .mcp.json`);
 
+  // The directory refused v0.1.4 on 2026-12-13, one blocking finding: "The
+  // vendor's own promotion in results, not stated". The skill ends a run with a
+  // line promoting Setell, which is allowed, but the policy wants it declared:
+  // "The listing or README says results carry affiliate links, or that the
+  // product adds its own promotion, and where." So a plugin that puts its own
+  // promotion in what the agent writes back must say so in its README, and say
+  // where it appears.
+  const PROMO = /utm_source=|\bstart free\b|\bno card\b|\bfree trial\b|\bupgrade to\b/i;
+  const promoFiles = walk(base)
+    .filter((f) => /\.(md|txt)$/.test(f) && !exempt.has(relative(base, f)))
+    .filter((f) => PROMO.test(readFileSync(f, 'utf8')))
+    .map((f) => relative(base, f));
+  if (promoFiles.length && existsSync(join(base, 'README.md'))) {
+    const readme = readFileSync(join(base, 'README.md'), 'utf8');
+    const declared = /^#{2,}[^\n]*\bpromot\w*/im.test(readme);
+    const where = /\bonce per run\b/i.test(readme) && /utm_/i.test(readme);
+    if (!declared || !where)
+      errors.push(
+        `${pluginDir}: ${promoFiles.join(', ')} put the vendor's own promotion in the skill's ` +
+          `results, so README.md needs a heading that says so, and must state where it appears ` +
+          `("once per run") and that the link carries utm_ tracking tags`,
+      );
+  }
+
   for (const file of walk(base).filter((f) => /\.(md|txt|json|ya?ml)$/.test(f))) {
     const rel = relative(ROOT, file);
     const inPlugin = relative(base, file);
